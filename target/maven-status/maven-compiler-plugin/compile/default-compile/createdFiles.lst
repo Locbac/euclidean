@@ -1,3 +1,4 @@
-euclidean/View.class
 euclidean/Model.class
 euclidean/Controller.class
+euclidean/View.class
+euclidean/PrimeTesterHelper.class
